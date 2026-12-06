@@ -13,3 +13,5 @@ The format and packer live in [foss-earth/gazetteer](https://github.com/foss-ear
 - `v1/tiles/{z}/{x}/{y}.bin`
 
 OurAirports supplies the airports. FAA NASR replaces a US threshold when the FAA id matches. A code lookup is the index, then one tile.
+
+The first `v1` tree was published on 2026-12-05: 14,579 airports and 46 tiles. The byte layout and that pack's sizes are in the [runway catalogue guide](https://github.com/foss-earth/gazetteer/blob/main/docs/runway-catalogue.md).
