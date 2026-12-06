@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "tileCount": 46,
+  "airportCount": 14579,
+  "indexBytes": 494351,
+  "tileBytes": {
+    "min": 96,
+    "median": 27830,
+    "p95": 93527,
+    "max": 121091
+  },
+  "sources": [
+    {
+      "name": "OurAirports",
+      "note": "airports.csv + runways.csv"
+    },
+    {
+      "name": "FAA NASR",
+      "note": "US thresholds replace OurAirports where the FAA id matches"
+    }
+  ]
+}
